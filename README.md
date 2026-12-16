@@ -4,7 +4,7 @@ A **Raiz** é uma plataforma web de social commerce rural que aproxima pequenos 
 
 <p align="center">
   <a href="https://social-commerce-rural.vercel.app/" target="_blank">
-    <strong>🌐 ACESSE A PLATAFORMA — RAIZ</strong>
+    <strong>ACESSE A PLATAFORMA — RAIZ</strong>
   </a>
 </p>
 
